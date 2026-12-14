@@ -1,4 +1,4 @@
- <div align="left">
+<div align="left">
 
 [🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md)
 
@@ -6,11 +6,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0c9e7b&height=200&section=header&text=Moacir%20Neto&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer&descAlignY=60&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0c9e7b&height=200&section=header&text=Moacir%20Neto&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Junior%20Full%20Stack%20Developer&descAlignY=60&descAlign=50" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moa-dev/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://moadev.com.br/)
 [![Visitor Badge](https://komarev.com/ghpvc/?username=moaaskt&style=for-the-badge&color=0c9e7b&label=VISITS)](https://moadev.com.br/)
+
+**Palhoça/SC, Brazil · Remote (Brazil) or hybrid in Greater Florianópolis (Palhoça, São José, and mainland Florianópolis)**
 
 </div>
 
@@ -18,13 +20,22 @@
 
 ## 👨‍💻 About Me
 
-I'm a software developer focused on **Backend Development**, with professional experience in **PHP, CodeIgniter 4, MySQL, REST APIs, and web applications in production**.
+I'm a **junior full stack developer focused on backend development**, with experience in **PHP, Laravel, CodeIgniter 4, MySQL, REST APIs, and web applications in production**.
 
-My experience includes developing and maintaining applications, integrating external services, implementing business logic, and investigating issues in real-world systems.
+My experience includes developing and maintaining applications, integrating external services, implementing business logic, and investigating issues in real-world systems — including checkout flows and payment integrations.
 
 I also build independent projects using **Laravel, Node.js, NestJS, TypeScript, Go, and Python**, exploring SaaS architectures, automation, and artificial intelligence solutions.
 
 I'm particularly interested in building well-structured, reliable, and maintainable systems. I enjoy understanding the problem before choosing the right technical solution.
+
+**English:** technical reading.
+
+---
+
+## 💼 Experience
+
+- **Digital Combo — freelance developer** (Jun 2026–present): web systems, landing pages, automation, and integrations for clients.
+- **Evento Santo — developer** (Jul 2025–May 2026): maintenance and evolution of an events and donations system in production, including checkout/payments, business rules, and support for real operations.
 
 ---
 
@@ -83,10 +94,18 @@ I'm particularly interested in building well-structured, reliable, and maintaina
 
 | Project | Description | Technologies |
 |---|---|---|
-| [Alvora](https://github.com/moaaskt/Alvora) | Multi-tenant B2B LMS platform with AI-powered dropout risk analysis and automated interventions. | Laravel, PHP, Livewire, Redis |
-| [VetOS AI](https://github.com/moaaskt/Vetos-AI) | SaaS platform for veterinary clinics, featuring clinical management, medical records, and AI capabilities. | NestJS, React, TypeScript, PostgreSQL |
-| [Sherlock Scraper](https://github.com/moacir1neto/sherlock-scraper) | B2B prospecting platform with data collection, CRM, AI enrichment, and WhatsApp automation. | Go, TypeScript, React, Redis |
-| [BuscaVag](https://github.com/moaaskt/Buscavag) | Intelligent job platform for job monitoring, AI-powered candidate matching, and application tracking. | Next.js, TypeScript, Python, FastAPI |
+| [Evento Santo](https://moadev.com.br/#/projetos) | Professional case: events and donations system in production, with maintenance, checkout, and payment integration. | PHP, CodeIgniter, MySQL, Docker |
+| [Alvora](https://github.com/moaaskt/Alvora) | B2B LMS platform with dropout risk scoring, queues, Redis, and AI integration. [confirm status: in development / demo / client] | Laravel, PHP, Livewire, Redis |
+| [BuscaVag](https://github.com/moaaskt/Buscavag) | Job monitoring and curation platform with compatibility analysis and application tracking. [confirm status: in development / demo / client] | Next.js, TypeScript, Python, FastAPI |
+| [G'Store](https://github.com/moaaskt/loja-virtual-codeigniter) | E-commerce store with products, cart, and admin panel. | PHP, CodeIgniter 4, MySQL, Bootstrap |
+
+---
+
+## 🧩 Services (freelance, fixed scope)
+
+- **Lead capture page + organized quote request form**, with request records and a conversation ready for customer service.
+- **Automation and integration:** APIs, webhooks, payments, and routines that are manual today.
+- **Maintenance and evolution** of existing PHP/Laravel/CodeIgniter systems.
 
 ---
 
@@ -102,7 +121,7 @@ I'm particularly interested in building well-structured, reliable, and maintaina
 
 ## 📫 Let's Connect
 
-I'm open to opportunities as a **Backend or Full Stack Developer**, as well as projects involving APIs, SaaS platforms, integrations, automation, and artificial intelligence.
+I'm open to opportunities as a **junior backend or full stack developer** — remote or hybrid in Greater Florianópolis, Brazil — as well as fixed-scope freelance projects involving APIs, SaaS platforms, integrations, automation, and artificial intelligence.
 
 <div align="center">
 
