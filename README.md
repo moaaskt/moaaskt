@@ -1,4 +1,4 @@
- <div align="left">
+<div align="left">
 
 [🇧🇷 Português](README.md) · [🇺🇸 English](README.en.md)
 
@@ -6,11 +6,13 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0c9e7b&height=200&section=header&text=Moacir%20Neto&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer&descAlignY=60&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0c9e7b&height=200&section=header&text=Moacir%20Neto&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Jr.%20%7C%20PHP%2FLaravel%20e%20React&descAlignY=60&descAlign=50" width="100%"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/moa-dev/)
 [![Portfólio](https://img.shields.io/badge/Portfólio-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://moadev.com.br/)
 [![Visitor Badge](https://komarev.com/ghpvc/?username=moaaskt&style=for-the-badge&color=0c9e7b&label=VISITAS)](https://moadev.com.br/)
+
+**Palhoça/SC · Remoto (Brasil) ou híbrido na Grande Florianópolis (Palhoça, São José e Florianópolis continental)**
 
 </div>
 
@@ -18,13 +20,22 @@
 
 ## 👨‍💻 Sobre mim
 
-Sou desenvolvedor de software com foco em **Backend**, experiência profissional com **PHP, CodeIgniter 4, MySQL, APIs REST e sistemas web em produção**.
+Sou desenvolvedor **Full Stack Jr. com foco em backend**, com experiência em **PHP, Laravel, CodeIgniter 4, MySQL, APIs REST e sistemas web em produção**.
 
-Atuo no desenvolvimento e manutenção de aplicações, integrações entre serviços, implementação de regras de negócio e investigação de problemas em sistemas reais.
+Atuo no desenvolvimento e manutenção de aplicações, integrações entre serviços, implementação de regras de negócio e investigação de problemas em sistemas reais — incluindo checkout e integração de pagamentos.
 
 Também desenvolvo projetos independentes utilizando **Laravel, Node.js, NestJS, TypeScript, Go e Python**, explorando arquiteturas SaaS, automações e soluções com inteligência artificial.
 
 Tenho interesse especial em construir sistemas organizados, confiáveis e fáceis de manter, buscando sempre entender o problema antes de definir a solução.
+
+**Inglês:** leitura técnica.
+
+---
+
+## 💼 Experiência
+
+- **Digital Combo — desenvolvedor freelancer** (jun/2026–atual): sistemas web, landing pages, automações e integrações para clientes.
+- **Evento Santo — desenvolvedor** (jul/2025–mai/2026): manutenção e evolução de sistema de eventos e doações em produção, checkout/pagamentos, regras de negócio e suporte à operação real.
 
 ---
 
@@ -82,10 +93,18 @@ Tenho interesse especial em construir sistemas organizados, confiáveis e fácei
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Alvora](https://github.com/moaaskt/Alvora) | Plataforma LMS B2B multi-tenant com IA para análise de risco de evasão e intervenções automatizadas. | Laravel, PHP, Livewire, Redis |
-| [VetOS AI](https://github.com/moaaskt/Vetos-AI) | SaaS para clínicas veterinárias com gestão clínica, prontuários e recursos de IA. | NestJS, React, TypeScript, PostgreSQL |
-| [Sherlock Scraper](https://github.com/moacir1neto/sherlock-scraper) | Plataforma de prospecção B2B com coleta de dados, CRM, IA e automações via WhatsApp. | Go, TypeScript, React, Redis |
-| [BuscaVag](https://github.com/moaaskt/Buscavag) | Plataforma inteligente para monitoramento de vagas, análise de compatibilidade com IA e gestão de candidaturas. | Next.js, TypeScript, Python, FastAPI |
+| [Evento Santo](https://moadev.com.br/#/projetos) | Case profissional: sistema de eventos e doações em produção, com manutenção, checkout e integração de pagamentos. | PHP, CodeIgniter, MySQL, Docker |
+| [Alvora](https://github.com/moaaskt/Alvora) | Plataforma LMS B2B com score de risco de evasão, filas, Redis e integração de IA. [confirmar status: em desenvolvimento / demo / cliente] | Laravel, PHP, Livewire, Redis |
+| [BuscaVag](https://github.com/moaaskt/Buscavag) | Monitoramento e curadoria de vagas, com análise de compatibilidade e gestão de candidaturas. [confirmar status: em desenvolvimento / demo / cliente] | Next.js, TypeScript, Python, FastAPI |
+| [G'Store](https://github.com/moaaskt/loja-virtual-codeigniter) | E-commerce com produtos, carrinho e painel administrativo. | PHP, CodeIgniter 4, MySQL, Bootstrap |
+
+---
+
+## 🧩 Serviços (freela, escopo fechado)
+
+- **Página de captação + formulário de orçamento organizado**, com registro do pedido e conversa pronta para atendimento.
+- **Automação e integração:** APIs, webhooks, pagamentos e rotinas que hoje são manuais.
+- **Manutenção e evolução** de sistema PHP/Laravel/CodeIgniter existente.
 
 ---
 
@@ -93,9 +112,7 @@ Tenho interesse especial em construir sistemas organizados, confiáveis e fácei
 
 <div align="center">
 
-
 <img src="https://streak-stats.demolab.com?user=moaaskt&theme=tokyonight&hide_border=true&locale=pt_BR&timezone=America%2FSao_Paulo" alt="GitHub Streak"/>
-
 
 </div>
 
@@ -103,7 +120,7 @@ Tenho interesse especial em construir sistemas organizados, confiáveis e fácei
 
 ## 📫 Vamos conversar?
 
-Estou aberto a oportunidades como **Desenvolvedor Backend ou Full Stack**, além de projetos envolvendo APIs, SaaS, integrações, automação e inteligência artificial.
+Estou aberto a oportunidades como **Desenvolvedor Backend Jr. ou Full Stack Jr.** — remoto ou híbrido na Grande Florianópolis — além de projetos freelance com escopo fechado envolvendo APIs, SaaS, integrações, automação e inteligência artificial.
 
 <div align="center">
 
